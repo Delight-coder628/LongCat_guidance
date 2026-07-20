@@ -1,0 +1,19 @@
+# Installed after the Ascend-provided torch/torch_npu wheels.
+# Do not install the upstream LongCat infer_requirements.txt in this environment.
+accelerate==1.11.0
+diffusers==0.36.0
+filelock==3.16.1
+fsspec==2024.6.1
+huggingface_hub==0.36.0
+Jinja2==3.1.4
+MarkupSafe==2.1.5
+networkx==3.3
+numpy==1.26.4
+packaging==24.2
+Pillow==10.4.0
+psutil==6.1.0
+safetensors==0.6.2
+sympy==1.13.1
+tokenizers==0.22.1
+transformers==4.57.1
+typing_extensions==4.12.2
